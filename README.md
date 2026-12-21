@@ -17,6 +17,7 @@ A console-based Banking Management System built in Java to demonstrate core **Ob
 
 ## Project Structure
 
+```
 Bank System/
     |__ src/
     |     |__ Account.java
