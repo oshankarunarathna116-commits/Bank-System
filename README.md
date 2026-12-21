@@ -1,18 +1,27 @@
-## Getting Started
+# Mini Banking System (Java OOP)
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+A console-based Banking Management System built in Java to demonstrate core **Object-Oriented Programming (OOP)** principles, exception handling, and Java Collections.
 
-## Folder Structure
+## Features
+- **Create Accounts:** Open new **Saving Accounts** (with a minimum balance rule of Rs. 1000) or **Current Accounts** (with custom overdraft limits).
+- **Deposit Money:** Securely deposit funds with input validation.
+- **Withdraw Money:** Account-specific withdrawal rules enforced at runtime.
+- **Account Inquiry:** View individual account details or list all registered accounts.
 
-The workspace contains two folders by default, where:
+## OOP Concepts Applied
+- **Abstraction:** `Account` is an abstract base class defining common attributes and an abstract `withdraw()` contract.
+- **Encapsulation:** Sensitive fields (`accountNumber`, `holderName`, `balance`) are protected using `private`/`protected` access modifiers and accessed via getters and controlled methods.
+- **Inheritance:** `SavingAccount` and `CurrentAccount` extend the `Account` superclass to reuse core functionality.
+- **Polymorphism:** Method overriding (`@Override`) allows `withdraw()` to behave differently for Saving vs. Current accounts, managed uniformly via an `ArrayList<Account>`.
+- **Custom Exception Handling:** Uses `InsufficientFundsException` to gracefully handle invalid withdrawals without crashing the application.
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+## Project Structure
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
-
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
-
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+Bank System/
+    |__ src/
+    |     |__ Account.java
+    |     |__ SavingAccount.java
+    |     |__ CurrentAccount.java
+    |     |__ BankSystem.java
+    |__ .gitignore
+    |__ README.md
