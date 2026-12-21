@@ -26,7 +26,7 @@ abstract class Account{
         if(amount>0){
             balance += amount;
             System.out.println("Deposited: Rs. " + amount + " | New Balance: Rs. " + balance);
-        }lse {
+        }else {
             System.out.println("Invalid deposit amount!");
         }
     }
@@ -39,8 +39,7 @@ abstract class Account{
     }
 }
 
-public class App {
-    public static void main(String[] args) {
-        System.out.println("Hello, World!");
-    }
-}
+
+
+
+
